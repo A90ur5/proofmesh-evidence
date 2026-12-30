@@ -1,0 +1,80 @@
+u=1115772: prefix masks=492 |T|=23992640 uncovered y=0
+u=1115772 nbad=0 bad=[]
+u=1166479: prefix masks=492 |T|=23640424 uncovered y=0
+u=1166479 nbad=0 bad=[]
+u=1228126: prefix masks=492 |T|=24006228 uncovered y=0
+u=1228126 nbad=0 bad=[]
+u=1251478: prefix masks=492 |T|=23003124 uncovered y=0
+u=1251478 nbad=0 bad=[]
+u=1383111: prefix masks=492 |T|=23564604 uncovered y=0
+u=1383111 nbad=0 bad=[]
+u=1389482: prefix masks=492 |T|=23824364 uncovered y=0
+u=1389482 nbad=0 bad=[]
+u=1429512: prefix masks=492 |T|=23782140 uncovered y=0
+u=1429512 nbad=0 bad=[]
+u=1532399: prefix masks=492 |T|=23601928 uncovered y=0
+u=1532399 nbad=0 bad=[]
+u=1561609: prefix masks=492 |T|=24027488 uncovered y=0
+u=1561609 nbad=0 bad=[]
+u=15902: prefix masks=492 |T|=23831609 uncovered y=0
+u=15902 nbad=0 bad=[]
+u=1711824: prefix masks=492 |T|=23716788 uncovered y=0
+u=1711824 nbad=0 bad=[]
+u=1768634: prefix masks=492 |T|=23899484 uncovered y=0
+u=1768634 nbad=0 bad=[]
+u=183389: prefix masks=492 |T|=23601260 uncovered y=0
+u=183389 nbad=0 bad=[]
+u=1850717: prefix masks=492 |T|=23858134 uncovered y=0
+u=1850717 nbad=0 bad=[]
+u=1867891: prefix masks=492 |T|=23765020 uncovered y=0
+u=1867891 nbad=0 bad=[]
+u=190178: prefix masks=492 |T|=22691938 uncovered y=0
+u=190178 nbad=0 bad=[]
+u=1923207: prefix masks=492 |T|=23692792 uncovered y=0
+u=1923207 nbad=0 bad=[]
+u=1953123: prefix masks=492 |T|=24061746 uncovered y=0
+u=1953123 nbad=0 bad=[]
+u=1953124: prefix masks=492 |T|=23990984 uncovered y=0
+u=1953124 nbad=0 bad=[]
+u=195997: prefix masks=492 |T|=23934292 uncovered y=0
+u=195997 nbad=0 bad=[]
+u=199712: prefix masks=492 |T|=24088400 uncovered y=0
+u=199712 nbad=0 bad=[]
+u=1: prefix masks=492 |T|=24006228 uncovered y=0
+u=1 nbad=0 bad=[]
+u=209886: prefix masks=492 |T|=23752318 uncovered y=0
+u=209886 nbad=0 bad=[]
+u=277742: prefix masks=492 |T|=24008898 uncovered y=0
+u=277742 nbad=0 bad=[]
+u=280927: prefix masks=492 |T|=23948572 uncovered y=0
+u=280927 nbad=0 bad=[]
+u=296291: prefix masks=492 |T|=23483632 uncovered y=0
+u=296291 nbad=0 bad=[]
+u=2: prefix masks=492 |T|=23959986 uncovered y=0
+u=2 nbad=0 bad=[]
+u=375567: prefix masks=492 |T|=23757974 uncovered y=0
+u=375567 nbad=0 bad=[]
+u=385271: prefix masks=492 |T|=23611710 uncovered y=0
+u=385271 nbad=0 bad=[]
+u=399766: prefix masks=492 |T|=23765020 uncovered y=0
+u=399766 nbad=0 bad=[]
+u=44754: prefix masks=492 |T|=23691772 uncovered y=0
+u=44754 nbad=0 bad=[]
+u=560072: prefix masks=492 |T|=23926366 uncovered y=0
+u=560072 nbad=0 bad=[]
+u=633729: prefix masks=492 |T|=23719296 uncovered y=0
+u=633729 nbad=0 bad=[]
+u=6818: prefix masks=492 |T|=24053612 uncovered y=0
+u=6818 nbad=0 bad=[]
+u=697801: prefix masks=492 |T|=24065394 uncovered y=0
+u=697801 nbad=0 bad=[]
+u=712332: prefix masks=492 |T|=24065748 uncovered y=0
+u=712332 nbad=0 bad=[]
+u=830527: prefix masks=492 |T|=23860816 uncovered y=0
+u=830527 nbad=0 bad=[]
+u=851109: prefix masks=492 |T|=23756422 uncovered y=0
+u=851109 nbad=0 bad=[]
+u=856471: prefix masks=492 |T|=24009926 uncovered y=0
+u=856471 nbad=0 bad=[]
+u=96203: prefix masks=492 |T|=23516699 uncovered y=0
+u=96203 nbad=0 bad=[]

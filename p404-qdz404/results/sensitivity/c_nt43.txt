@@ -1,0 +1,3 @@
+u=7 bad class 43: 1 of 390625 y uncovered
+u=7 nbad=1
+range 7 8: nu=1 maxbad=1 at u=7 hist: 1:1

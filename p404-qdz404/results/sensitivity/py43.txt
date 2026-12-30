@@ -1,0 +1,2 @@
+u=7: prefix masks=492 |T|=8244954 uncovered y=1
+u=7 nbad=1 bad=[43]
