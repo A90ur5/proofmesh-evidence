@@ -1,0 +1,59 @@
+Report text: 11a_checkpoint_C4b
+Node: C4b (child h2 of the C4 decomposition)
+
+== note
+C4b = divisors with a prime of order > min(2m,1024). True by computation (0.016 of zone2 RHS at m=256, upper bound 0.077; budget 0.15). No Lean route under current caps: see the comment block.
+
+== checkpoint
+/-
+C4b of lf47_256_1023_zone2_large_d: divisors with a prime of long multiplicative order.
+Status: TRUE by computation, no Lean route under the current verifier caps. Evidence and the reasons follow.
+
+Statement in ordinary terms. 256 <= m <= 1023, H = (20m)^4, D = H^2 * 2^(floor(m/16)+4), K = min(2m, 1024),
+X = 1 + 2^a - 2^b - 2^c. Sum over 0 <= a,b,c < m of (m - max(a,b,c)) times the sum of d/phi(d)^2 over odd d | X with
+H < d <= D, every prime of d at most H, and at least one prime p | d with ord_p(2) > K.
+Claim: at most (6/3200) * pot(m), which is 0.15 of the zone2 right side.
+
+Measured size (exact sieve of every prime below 2^28 over all triples, plus an estimate for larger primes; at m=1023
+the sieve stops at 2^24), as a fraction of the zone2 right side:
+  m = 256: 0.0157   300: 0.0117   400: 0.0071   512: 0.0045   700: 0.0026   1023: 0.0016
+Computer upper bound (same sieve, worst-case terms for the unsieved cofactor; floating point, not interval-rounded):
+  m = 256: 0.0772   512: 0.0431   700: 0.046     (budget 0.15)
+For the whole zone2 node the same method gives at most 0.591 of the right side for every m in [256, 1023].
+
+Why it cannot be proved in Lean at present. Three classes of method were worked through.
+
+1. Pointwise bounds (sizes only). Each X has at most (M+1)/log2(p) primes above p. For divisors with exactly one long
+   prime, the best pointwise bound, given the exact short-order part of every X, is about 0.204 / 0.200 / 0.166 of the right
+   side at m = 256 / 512 / 1023: above the budget at every m, although the true size falls roughly like m^-1.6. For divisors with
+   two or more long primes the pointwise bound per triple is 1.5 (two primes) to 180 (four primes) times a budget of 0.2 of
+   the right side at m = 256. The slack of 10 to 95 between truth and budget cannot be used: the pointwise bounds do not fall with m.
+
+2. Averaged data. Take as known, exactly, for every long prime p: the number of triples with p | X, the same per
+   level M = max(a,b,c), all pair-collision counts between triples, uniqueness along every line (a prime of order
+   above m divides at most one X on each line where one or several exponents are shifted), and the size constraint.
+   An explicit rearrangement of the incidences respects all of this and concentrates the small long primes
+   (between 2m and 4m) on a thin set of triples. Its value is 2.9 / 2.9 / 4.9 times a budget of 0.2 of the right side
+   at m = 256 / 512 / 1023 with global counts, and 0.75 / 0.64 / 1.10 times that budget with exact per-level counts
+   (which already cost more kernel work than sieving every X). So no method whose inputs are counts per prime, per
+   line or per pair of triples can prove the bound for all m. What is missing is row data: how many small long primes
+   divide one and the same X. Exponential-sum estimates reach only p < m^2/log^2 m; Rankin's trick loses 30;
+   large-sieve inequalities are dominated by the modulus; Nair-Tenenbaum type theorems need a dense family.
+
+3. Sieving every X inside the kernel. This is the computer proof made formal. Two unsieved primes whose product is
+   near H cannot be excluded by size, so the sieve must reach about sqrt(H): about 2^25 at m = 256, rising to about 2^27.5 at
+   m = 1023. Measured under `decide +kernel` (Lean 4.36): building a number divisible by every
+   prime below that limit costs 18.5 microseconds and 2.7 KB per sieve candidate, that is 119 s and 17.6 GB at m = 256
+   and 670 s and 99 GB at m = 1023, for each declaration, before a single X is processed (caps: 85 s, 8 GB). The
+   product cannot be passed between declarations, and the bound is not additive over prime ranges. On top of that
+   come 5.4e8 values of X at 0.26 to 4 ms each, that is 1,600 to 22,000 leaf nodes.
+
+What would change this: caps of about 100 GB and 15 minutes per declaration (or an importable verified constant for
+the product of the primes below 2^28), and even then some 500 kernel-hours; or a theorem bounding the number of primes in (2m, 2^20) of order
+above 2m that divide a single X, on average over the triples; or a planner re-split of the parent node.
+
+Related node C4a (all primes of d of order at most K, d not dividing the pattern number Q) is a finite certificate
+problem of the same kind as the pattern child C3 (factor tables of 2^k - 1 for k <= 1024, all completely factored
+according to factordb; residue tables per prime; binned divisor histograms).
+-/
+

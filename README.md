@@ -8,6 +8,7 @@ re-check script, and an honest description of what the evidence does and does no
 | directory | task / node | result | kind of evidence |
 |---|---|---|---|
 | [`p404-qdz404/`](p404-qdz404/) | `L-erdos-p404` / `qdz404_shifted_factorial_cover` | statement **true** (E = ∅ for every centre); no Lean proof | exhaustive computation, two independent implementations |
+| [`lf47-short-two-power-variance/`](lf47-short-two-power-variance/) | `L-goldbach-blue-linnik-short-two-power-variance` / `lf47_256_1023_zone2_large_d` (children C4a, C4b), `lf47_256_1023_zone1_comp` | C4a and C4b **true by computation** for every m (no Lean proof); zone1_comp not settled (lower bound 0.985 of RHS); sibling C3′ proved in Lean on ProofMesh | exact sieve with floating-point block upper bounds, brute-force cross-checks |
 
 Related, kept in its own repository:
 [A90ur5/erdos-778-n11-refutation](https://github.com/A90ur5/erdos-778-n11-refutation) shows that ten

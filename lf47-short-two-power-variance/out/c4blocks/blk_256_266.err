@@ -1,0 +1,3 @@
+block m0 256 m1 266 H0 687194767360000 (2^49.288) H1 801025845760000 K0 512 K1 532 primes 14632405 (max 4611545283086450689) KMAX 532
+phase1 done 28.8s, incidences 29249237
+phase2 done 51.7s triples-with-hits 8947698 nodes 694106181 dp-sets 1165 maxk 29 expcap 0

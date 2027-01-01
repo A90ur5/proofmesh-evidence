@@ -1,0 +1,20 @@
+Report text: 03_report_zone1_comp
+Node: lf47_256_1023_zone1_comp
+
+== failure_class
+LOCAL_STUCK
+
+== strategy_fingerprint
+exact-sieve-2p32-all-triples-m256-ratio-0.985-true-without-margin
+
+== tried_approach
+Exact sieve of every prime < 2^32 over all 256^3 triples (odd cofactor < 2^64 is prime), exact divisor sums per triple; calibrated estimate for unsieved primes; checked against an exact-rational brute force.
+
+== verifiable_fact
+m=256: LHS >= 4.0617e11 = 0.9850*RHS (RHS 4.1234e11), estimated truth 0.9915. m=258: >= 0.9739. m=262: >= 0.9515. Guidance says >14x.
+
+== recommended_action
+Re-split parent: zone1_elem truly uses ~1-3% of H/128 (provable ~12%). Refreeze elem at H/640, comp at 7H/320: comp ratio ~0.71 at m=256.
+
+== compiler_fact
+Lower bound: for each triple a,b,c < 256 with X = 1+2^a-2^b-2^c != 0, take S = the part of |X| made of primes < 2^32 (plus an odd cofactor < 2^64, which is then prime) and sum (d/phi(d))^2 over d | S with 65 <= d <= H, omega(d) >= 2, and not (d <= 429 and ord_d(2) >= 256). Every such d divides X, so this is a lower bound for the node's LHS: 4.061724519e11 against RHS 4.123378342e11 (ratio 0.98505). m=257: 0.97951, 258: 0.97386, 259: 0.96830, 260: 0.96266, 261: 0.95710, 262: 0.95153; with primes < 2^24 only, m=300: 0.7506. Unsieved part: a prime q > 2^32 of a composite cofactor times a sieved divisor s <= H/q. Random-model estimate +0.00649 of RHS at m=256; the same estimator predicted +0.01752 for the sieve step 2^24 -> 2^32 and the measured step was +0.01763. Estimated truth 0.9915 of RHS. The families (2^g-1) | X (g | a-b, g | c, or b<->c) alone give 0.38 of RHS at m=256. A computational upper bound is out of reach here: primes of the cofactor in (2^32, H/3] cannot be excluded, and the worst case adds ~0.3. Checks: exact-rational brute force of the whole sum at small m; exact-integer recomputation of 144 triples at m=256 (0 mismatches). Floating-point sums, no interval rounding.

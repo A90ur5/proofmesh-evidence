@@ -1,0 +1,31 @@
+Report text: 11c_checkpoint_C4a
+Node: C4a (child h1 of the C4 decomposition)
+
+== note
+C4a = short-order part of C4 (all primes of d divide some 2^k-1, k <= min(2m,1024)). Finite certificate, about 100 leaves; truth 0.028-0.049 of zone2 RHS, budget 0.20. Plan in the comment block.
+
+== checkpoint
+/-
+C4a of lf47_256_1023_zone2_large_d: divisors d of X, not dividing the pattern number Q, all of whose primes p divide
+2^k - 1 for some k <= K = min(2m, 1024). Budget 8/3200 * pot = 0.20 of the zone2 right side.
+
+Measured size (exact sieve): 0.038 / 0.036 / 0.043 / 0.049 / 0.041 / 0.028 of the zone2 right side at
+m = 256 / 300 / 400 / 512 / 700 / 1023. Slack 4.1x (m = 512) to 7.3x.
+
+What it is made of. At m = 256 almost all of it is (divisor of Q) times (an accidental short-order cofactor). For
+m > 256 it is dominated by the pattern families with g >= 256, which the cap g < 256 in Q removes from the pattern
+child: (2^g - 1) | X when g | a-b and g | c (and the mirror with b, c swapped), (2^g + 1) | X when a = g and
+b - c = g mod 2g. The degenerate lines a = b, a = c, b = 0, c = 0 (X = +-2^x (2^n - 1), n >= 256) alone carry 0.0175 at
+m = 512.
+
+Route: a finite certificate.
+(1) Factor data: every prime <= H of 2^k - 1, k <= 1024, with primality certificates, and floor certificates (all
+    prime factors > H) for the large factors. factordb lists 2^k - 1 as completely factored for every k <= 1024.
+    At least 1970 short primes <= H, of which at least 540 lie above 2^34 (found by ECM; the list above 2^34 is not
+    yet proved complete).
+(2) Per prime p of order k: the zero set of X mod p in (Z/k)^3, at k^2 kernel steps per prime (sum of k^2 about 7e8).
+(3) Combination: pattern-class divisor histograms (as for the pattern child, with g up to m) convolved with the exact
+    accidental densities along each class lattice, plus a Rankin cap for two or more accidental primes.
+Estimated size: of the order of 100 leaf nodes; the histogram machinery is the same as for the pattern child.
+-/
+

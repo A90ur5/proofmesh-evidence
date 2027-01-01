@@ -1,0 +1,5 @@
+block mode: H fixed to H(450)
+primes 14631069 (max 17137716527) MLO 499 MMAX 499 Hmax 6561000000000000
+phase1 done 102.1s, incidences 192554766
+prime cofactors: 321955 (used, <= Hmax/3: 271057)
+phase2 done 409.2s, triples with hits 58963756, divisor nodes 21240969021

@@ -1,0 +1,9 @@
+m=400 secs 357
+m=512 secs 601
+r28 m=256 secs 206
+r28 m=300 secs 343
+r28 m=400 secs 719
+m=700 secs 1728
+r28f m=256 secs 164
+r28f m=512 secs 1618
+m=1023 secs 3575

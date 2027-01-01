@@ -1,0 +1,3 @@
+m 256 H 687194767360000 (2^49.29) D 2^118.58 primes 1078684 (max 17137716527) KMAX 512
+phase1 done 6.4s, incidences 24656338
+phase2 done 79.4s triples-with-hits 7902211 nodes 1210012529 maxk 27 expcap 0

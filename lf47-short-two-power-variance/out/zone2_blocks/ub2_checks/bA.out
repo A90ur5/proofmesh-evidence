@@ -1,0 +1,3 @@
+EST2 m=280 zone2 expected extra from unsieved primes (random model): 3.487618e-06 (0.00555 of rhs)
+EST m=280 zone1 expected extra from unsieved primes (random model): all q>PLIM: 1.509769e+10 (0.02798 of rhs); PLIM<q<=16*PLIM: 6.604440e+09 (0.01224 of rhs)
+280 Z1 lhs>=6.232284437e+11 rhs=5.396715886e+11 ratio=1.15483 | Z2 lhs>=1.094709500e-04 rhs=6.282604167e-04 ratio=0.17424 | Z2 pattern(d|Q) 0.11191  bigprime-anchored 0.00000  other 0.06233 || UPPER: sieved 0.17424 + U1 0.11673 + U2 0.185469 + nohit 0.01342/0.183625 = 0.67349 of rhs

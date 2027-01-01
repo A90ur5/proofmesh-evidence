@@ -1,0 +1,14 @@
+# raw kernel timings: file wall_s maxRSS_MB (core Lean v4.36.0, `lean FILE`, decide +kernel)
+# [A] = 12-core machine A (idle for b_*, pt_14/17/20; loaded ~20-50 for t_r2/nv/rt and l_*), [local] = 6-core machine B (load ~2)
+# baseline empty-ish file: 0.19-0.23 s, 463 MB
+[A] b_base/mul/mod/gcd 1e5: 0.73/0.70/0.68/0.69 (lake env)   1e6: 0.68/0.69/0.68/0.75   1e7: 0.78/0.77/0.77/2.05   1e8: 1.43/2.09/1.90/23.54
+[A] b_gcd_1e8 direct lean: 23.02 s, 627 MB
+[A] t_pt_10 0.23 481 | t_pt_14 0.69 578 | t_pt_17 4.64 1303 | t_pt_20 37.60 7139   (one odd number per leaf, ~20-bit numbers)
+[A] t_mt_10 0.26 | t_mt_13 0.84 | t_r2s_10 0.96 | t_r2s_13 2.61 | t_nvs_10 0.89 | t_nvs_13 2.10   (P = ptree 14, 3.3e5 bits)
+[A] t_r2_10 44.66 7169 | t_nv_10 71.74 | t_rt_10 63.62 | t_r2_13 66.89 7410 | t_nv_13 134.15 | t_rt_13 67.90  (P = ptree 20 = 2.8e7 bits, 37.6 s of it)
+[A,loaded] l_16_12 1.79 | l_64_10 1.75 | l_256_8 2.02 | l_16_16 22.90 2837 | l_64_14 21.30 2687 | l_rec_64_14 19.89 2637 | l_256_12 21.13 2890
+[local] t_pt_14 0.85 578 | t_pt_17 5.76 1303 | l_64_14 17.20 2694 | m_fold 23.00 3746
+[local] o_loop_add(1e5 steps) 3.12 986 | o_loop_4op 5.35 1362 | o_tree_add(2^17 leaves) 6.98 1416
+[local] r_x_10 0.42 | r_bt_10 0.47 | r_rt_10_1e6 0.59 | r_rt_10_1e7 0.66 | r_x_13 1.74 | r_bt_13 2.11 | r_rt_13_1e6 3.20 | r_rt_13_1e7 3.38 | r_x_14 3.40 903 | r_bt_14 4.13 996 | r_rt_14_1e6 6.46 1255 | r_rt_14_1e7 6.79 1258
+[local] r2_blk_8_6 4.19 984 | r2_blk_9_5 4.18 990 | r2_blk_8_8 17.26 2539   (2^16 X, fixed (b,c) blocks, P=1e6 bits)
+[local] n_8_0 2.72 842 | n_11_0 18.40 3150 | n_11_6 32.04 4077 | n_11_8 80.30 7126   (wheel-2310 candidates near 2^24: 2^kc*480; 2^(8+j) X)

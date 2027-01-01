@@ -1,0 +1,4 @@
+primes 3958109 (max 17137716527) MLO 256 MMAX 270 Hmax 850305600000000
+phase1 done 45.9s, incidences 29673173
+prime cofactors: 239853 (used, <= Hmax/3: 204809)
+phase2 done 211.3s, triples with hits 9314255, divisor nodes 1485619418

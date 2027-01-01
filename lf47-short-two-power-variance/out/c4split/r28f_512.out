@@ -1,0 +1,12 @@
+m=512 PLIM=268435456 NP=14632374 rhs=3.844206e-03  (all values below are fractions of rhs; C4 budget 14/3200 pot = 0.35)
+sieved d>H, all p<=H:  A=0.072924  C3(d|Q)=0.019926  C4=0.052999   RankinD(d>D, subtract for LB)=6.224e-24
+S1 (ord<=2m):  C4a=0.049345  C4b=0.003654
+S2 (ord<=511): C4a=0.048647  C4b=0.004352
+S3 (ord<=1024): C4a=0.049345  C4b=0.003654
+triples with some capped g>=256 (pattern families pushed out of Q): C4=0.034757  C4b_S1=0.000000
+C4a_S1 split: pure accidental (d coprime to Q) = 0.001899, mixtures (gcd(d,Q)>1) = 0.047446
+degenerate lines (a=b|a=c|b=0|c=0): C4=0.017474  C4a_S1=0.017474  C4b_S2=0.000000
+unsieved: EST(random model, q in (PLIM,H]) = 0.000833   UB terms: U1=0.031699 U2=4.157e-03 NOHIT2=3.536e-03
+RAW 512 2.803359044e-04 7.659863862e-05 2.037372657e-04 1.896904786e-04 1.404678718e-05 1.870087954e-04 1.672847038e-05 2.392665091e-26 3.204079461e-06 1.218556547e-04 1.597880584e-05 1.359317200e-05 6.717309067e-05 0.000000000e+00 6.717309067e-05
+RAW3 512 1024 1.896904786e-04 1.404678718e-05 1.336146402e-04 0.000000000e+00
+RAW4 512 7.299741887e-06

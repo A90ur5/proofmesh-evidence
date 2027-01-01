@@ -1,0 +1,8 @@
+block m0 48 m1 48 H0 849346560000 (2^39.628) H1 849346560000 K0 96 K1 96 primes 1078252 (max 17137716527) KMAX 511
+phase1 done 0.1s, incidences 153988
+phase2 done 0.1s triples-with-hits 52898 nodes 447826 dp-sets 0 maxk 10 expcap 0
+block m0=48 m1=48 K0=96 K1=96 PLIM=16777216 NP=1078252 rhs(m0)=2.595083333e-06   (values: fractions of rhs(m0))
+sieved: A=0.093621  QP=0.007711  C4a=0.003612  C4b_sieved=0.082298  (degenerate lines: C4a 0.000000 C4b 0.000000)
+unsieved (all to C4b): U1=0.000000 U2=0.000000 G2=0.000009
+UPPER C4a=0.003612 (budget 0.20, use 0.0181)  C4b=0.082308 (budget 0.15, use 0.5487)  expcap=0
+RAWB 48 48 96 96 2.429539944e-07 2.000960761e-08 9.373606529e-09 2.135707803e-07 0.000000000e+00 0.000000000e+00 2.404835154e-11 2.595083333e-06

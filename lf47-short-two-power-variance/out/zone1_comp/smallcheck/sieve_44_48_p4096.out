@@ -1,0 +1,7 @@
+EST2 m=44 zone2 expected extra from unsieved primes (random model): 0.000000e+00 (0.00000 of rhs)
+EST m=44 zone1 expected extra from unsieved primes (random model): all q>PLIM: 2.143716e+05 (0.15315 of rhs); PLIM<q<=16*PLIM: 1.494241e+05 (0.10675 of rhs)
+44 Z1 lhs>=1.951188615e+07 rhs=1.399726451e+06 ratio=13.93979 | Z2 lhs>=3.837705843e-08 rhs=1.867250000e-06 ratio=0.02055 | Z2 pattern(d|Q) 0.00380  bigprime-anchored 0.00000  other 0.01675
+45 Z1 lhs>=2.207802012e+07 rhs=1.670951294e+06 ratio=13.21284 | Z2 lhs>=5.197818072e-08 rhs=2.037434896e-06 ratio=0.02551 | Z2 pattern(d|Q) 0.00473  bigprime-anchored 0.00000  other 0.02078
+46 Z1 lhs>=2.488140907e+07 rhs=1.983830161e+06 ratio=12.54211 | Z2 lhs>=7.099173365e-08 rhs=2.215354167e-06 ratio=0.03205 | Z2 pattern(d|Q) 0.00602  bigprime-anchored 0.00000  other 0.02602
+47 Z1 lhs>=2.792869428e+07 rhs=2.343398180e+06 ratio=11.91803 | Z2 lhs>=8.516746976e-08 rhs=2.401179687e-06 ratio=0.03547 | Z2 pattern(d|Q) 0.00635  bigprime-anchored 0.00000  other 0.02912
+48 Z1 lhs>=3.115205932e+07 rhs=2.755156378e+06 ratio=11.30682 | Z2 lhs>=1.045493191e-07 rhs=2.595083333e-06 ratio=0.04029 | Z2 pattern(d|Q) 0.00771  bigprime-anchored 0.00000  other 0.03258

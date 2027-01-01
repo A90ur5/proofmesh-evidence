@@ -1,0 +1,24 @@
+Report text: 11b_report_C4b
+Node: C4b (child h2 of the C4 decomposition)
+
+== failure_class
+LOCAL_STUCK
+
+== strategy_fingerprint
+c4b-long-order-core-true-by-sieve-2p28-no-kernel-route
+
+== tried_approach
+Exact sieve to 2^28 over all triples; pointwise size bounds; averaged per-prime, per-level, line and collision counts (explicit adversary); kernel-checked per-X sieve (timed under decide +kernel).
+
+== verifiable_fact
+True by computation: 0.0157 of zone2 RHS at m=256, 0.0045 at 512, 0.0016 at 1023; upper bound 0.077 / 0.043 at 256 / 512; budget 0.15.
+
+== recommended_action
+Flag as open core. Needs caps near 100 GB / 15 min per declaration, or a new averaged bound for long-order primes in (2m, 2^20).
+
+== compiler_fact
+Three classes of method, each worked through with numbers.
+1. Pointwise (sizes only): for divisors with exactly one long prime the best pointwise bound, given the exact short-order part of every X, is about 0.204 / 0.200 / 0.166 of zone2 RHS at m = 256 / 512 / 1023, above the 0.15 budget at every m; for two or more long primes it is 1.5 to 180 times a budget of 0.2*RHS per triple at m=256. The slack (10x to 95x between truth and budget) cannot be used because these bounds do not fall with m.
+2. Averaged data: with exact counts of triples per long prime, per level M, all pair-collision counts and line uniqueness, an explicit rearrangement of the incidences still reaches 2.9 / 2.9 / 4.9 times a budget of 0.2*RHS at m = 256 / 512 / 1023 (0.75 / 0.64 / 1.10 with exact per-level counts, which cost more than sieving every X). Missing is row data: how many long primes below about 2^15 divide the same X. Exponential sums reach only p < m^2/log^2 m; Rankin loses 30x; large sieve is dominated by the modulus.
+3. Kernel sieve of every X: pairs of unsieved primes with product near H force the sieve limit to about sqrt(H): 2^25 at m=256, 2^27.5 at m=1023. Measured under decide +kernel (Lean 4.36): 18.5 microseconds and 2.7 KB per sieve candidate, so the product of candidates alone costs 119 s / 17.6 GB (m=256) to 670 s / 99 GB (m=1023) per declaration, against 85 s / 8 GB; it cannot be shared between declarations and the bound is not additive over prime ranges. Then 5.4e8 values of X at 0.26 to 4 ms each: 1,600 to 22,000 leaves.
+Truth: exact sieve of all primes < 2^28 over all triples (2^24 at m=1023) plus an estimate for larger primes: 0.0157, 0.0117, 0.0071, 0.0045, 0.0026, 0.0016 of zone2 RHS at m = 256, 300, 400, 512, 700, 1023. Computer upper bound (same sieve plus worst-case cofactor terms; floating point): 0.0772 (m=256), 0.0431 (512), 0.046 (700). Whole zone2: at most 0.591 of RHS for every m. Brute-force cross-checks at m=48 and 64 agree to 10 digits.
